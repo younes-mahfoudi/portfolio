@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Younes Mahfoudi, wet plaster</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Younes Mahfoudi, front-end developer and R&amp;D team lead in Bordeaux, France.">
+<link rel="canonical" href="https://younes-mahfoudi.github.io/portfolio/en/">
+<link rel="alternate" hreflang="fr" href="https://younes-mahfoudi.github.io/portfolio/">
+<link rel="alternate" hreflang="en" href="https://younes-mahfoudi.github.io/portfolio/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:url" content="https://younes-mahfoudi.github.io/portfolio/en/">
+<meta property="og:title" content="Younes Mahfoudi, wet plaster">
+<meta property="og:description" content="A portfolio to visit like a museum: five projects cast in plaster, lit by your cursor.">
+<meta property="og:image" content="https://younes-mahfoudi.github.io/portfolio/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A row of colorful museum rooms under the name Younes Mahfoudi in plaster letters">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6d1f16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a32e20'/%3E%3Cpath d='M9 6v19l5-5 3 7 4-2-3-6h7z' fill='%23f3f1ec'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/Federo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#projection-studio">Skip to the projects</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header>
+  <a class="name" href="#entrance">Younes Mahfoudi</a>
+  <nav id="plan" aria-label="Floor plan"></nav>
+  <button id="mode" type="button" aria-pressed="false"><span class="long">Text version</span><span class="short">Text</span></button>
+  <a id="lang" href="../" hreflang="fr" lang="fr"><span class="long">Français</span><span class="short">FR</span></a>
+</header>
+
+<main>
+<section id="entrance" data-room="Entrance">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Turn around</span></button>
+  <div class="card" data-to="Back to the rooms">
+    <h1>Front-end developer and R&amp;D team lead, based in Bordeaux</h1>
+    <p>Five projects, cast in white plaster<span class="only-3d"> and lit by <span class="for-mouse">your cursor</span><span class="for-touch">your finger</span></span>.<span class="only-3d"> Scroll to walk, drag to look around.</span></p>
+    <p class="actions"><a class="button" href="#projection-studio">Enter the first room</a></p>
+  </div>
+  <div class="card back" data-to="Turn around" hidden>
+    <h2>The building site</h2>
+    <p>The ladder and the bags of plaster are still here. Every room has something behind you too, so remember to turn around.</p>
+  </div></div>
+</section>
+
+<section id="projection-studio" data-room="Projection Studio">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Turn to the beam</span></button>
+  <div class="card" data-to="Back to the panel">
+    <h2>Projection Studio</h2>
+    <p>Projection mapping in the browser. A photo becomes shapes, the shapes come to life, and a projector lays them back exactly onto the real object.<span class="only-3d"> That is what is happening on this panel: the projector is behind you.</span></p>
+    <dl><dt>Medium</dt><dd>JavaScript, no server, no account</dd><dt>Collection</dt><dd>Public code</dd></dl>
+    <p class="actions"><button class="button" type="button" data-act="1">Change the mood</button><span class="status" data-status="1" aria-live="polite">Bloom</span></p>
+    <p class="links"><a href="https://younes-mahfoudi.github.io/projection-studio/" target="_blank" rel="noopener">Open the tool</a><a href="https://github.com/younes-mahfoudi/projection-studio" target="_blank" rel="noopener">See the code</a></p>
+  </div>
+  <div class="card back" data-to="Turn to the beam" hidden>
+    <h3>The beam</h3>
+    <p>The whole image travels in the light, from the projector to the petals. <span class="for-mouse">Move the cursor</span><span class="for-touch">Touch the room</span>: the machine slides, the image stays on the flower.</p>
+    <p class="actions"><button class="button" type="button" data-act="1a">Change the mood</button><span class="status" data-status="1a" aria-live="polite">Bloom</span></p>
+  </div>
+  <div class="card back" data-to="Turn to the projector" hidden>
+    <h3>The projector</h3>
+    <p>This is what <span class="for-mouse">your cursor</span><span class="for-touch">your finger</span> moves along the rail. Inside the lens, the image is already warped to land exactly on each petal.</p>
+    <p class="actions"><button class="button" type="button" data-act="1b">Change the mood</button><span class="status" data-status="1b" aria-live="polite">Bloom</span></p>
+  </div></div>
+</section>
+
+<section id="film" data-room="CHDK film simulation">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Turn around: the subject</span></button>
+  <div class="card" data-to="Back to the camera">
+    <h2>CHDK film simulation</h2>
+    <p>A module that gives a 2005 Canon compact the look of eight films, inside the camera, with no computer.<span class="only-3d"> Here the whole room goes through its color tables, and the photo is drying behind you.</span></p>
+    <dl><dt>Medium</dt><dd>C with integer math only, film model in Python</dd><dt>Collection</dt><dd>Public code, 164 Canon models supported, only one tested for real</dd></dl>
+    <p class="actions"><button class="button" type="button" data-act="2">Change the film</button><span class="status" data-status="2" aria-live="polite">No film</span></p>
+    <p class="links"><a href="https://github.com/younes-mahfoudi/chdk-film-simulation" target="_blank" rel="noopener">See the code</a></p>
+  </div>
+  <div class="card back" data-to="Turn around: the subject" hidden>
+    <h3>The subject</h3>
+    <p>The camera across the room really does photograph it. Each print is taken through its lens, then goes through the color table of the film.</p>
+    <p class="actions"><button class="button" type="button" data-act="2a">Take a photo</button><span class="status" data-status="2a" aria-live="polite">Eight films to try</span></p>
+  </div></div>
+</section>
+
+<section id="surf" data-room="Surf Lacanau">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Turn around: the wave</span></button>
+  <div class="card" data-to="Back to the watch">
+    <h2>Surf Lacanau</h2>
+    <p>A Garmin watch face that puts the surf report for Lacanau, on the French Atlantic coast, on your wrist.<span class="only-3d"> The relief follows the forecast swell, day by day. The wave is behind you.</span></p>
+    <dl><dt>Medium</dt><dd>Monkey C, Cloudflare Worker</dd><dt>Collection</dt><dd>Public code, 123 compatible watches</dd></dl>
+    <p class="actions"><button class="button" type="button" data-act="3">Next day</button><span class="status" data-status="3" aria-live="polite">Thursday 24, 2 to 4.5 m</span></p>
+    <p class="links"><a href="https://github.com/younes-mahfoudi/lacanau-surf" target="_blank" rel="noopener">See the code</a><span>Forecast recorded on December 24, 2026</span></p>
+  </div>
+  <div class="card back" data-to="Turn around: the wave" hidden>
+    <h3>The wave of the day</h3>
+    <p>The swell forecast for Lacanau, at the scale of the surfer. Change the day: the watch and the wave move together.</p>
+    <p class="actions"><button class="button" type="button" data-act="3a">Next day</button><span class="status" data-status="3a" aria-live="polite">Thursday 24, 2 to 4.5 m</span></p>
+  </div></div>
+</section>
+
+<section id="reveal" data-room="Reveal">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Turn around: the wall</span></button>
+  <div class="card" data-to="Back to the veiled bust">
+    <h2>Reveal</h2>
+    <p>A dating app where you listen before you look. It all starts with a voice, then the photos are revealed as the conversation goes on.<span class="only-3d"> Here the face stays veiled, except on the opposite wall.</span></p>
+    <dl><dt>Medium</dt><dd>iPhone app, coming soon to the App Store</dd><dt>Collection</dt><dd>Private: the code is not public</dd></dl>
+    <p class="actions"><button class="button" type="button" data-act="4">Play the voice</button><span class="status" data-status="4" aria-live="polite">Fictional profile, synthetic voice</span></p>
+    <p class="links"><a href="https://beta.meetreveal.app/en" target="_blank" rel="noopener">Visit the Reveal website</a></p>
+  </div>
+  <div class="card back" data-to="Turn around: the wall" hidden>
+    <h3>A face, if you listen</h3>
+    <p>The pins come forward as long as the voice speaks, and sink back into the wall if you stop it. That is the idea behind Reveal: people discover each other by talking.</p>
+    <p class="actions"><button class="button" type="button" data-act="4a">Play the voice</button><span class="status" data-status="4a" aria-live="polite">Waiting for you to listen</span></p>
+  </div></div>
+</section>
+
+<section id="ocab" data-room="Ocab">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Turn around: departures</span></button>
+  <div class="card" data-to="Back to the car">
+    <h2>Ocab</h2>
+    <p>A car to the airport, shared by travelers who leave at the same time. The price drops when someone joins you. It never goes up.</p>
+    <dl><dt>Medium</dt><dd>Mobile app and website</dd><dt>Collection</dt><dd>Private: the code is not public</dd></dl>
+    <p class="actions"><button class="button" type="button" data-act="5">Add a passenger</button><span class="status" data-status="5" aria-live="polite">Alone, €60</span></p>
+    <p class="links"><a href="https://www.ocab.pro/" target="_blank" rel="noopener">Visit the Ocab website</a><span>Sample price</span></p>
+  </div>
+  <div class="card back" data-to="Turn around: departures" hidden>
+    <h3>Departures</h3>
+    <p>Three flights close together, one car. Each traveler who gets in leaves the sidewalk and lowers the price for the others.</p>
+    <p class="actions"><button class="button" type="button" data-act="5a">Add a passenger</button><span class="status" data-status="5a" aria-live="polite">Alone, €60</span></p>
+    <p class="links"><span>Sample flights and prices</span></p>
+  </div></div>
+</section>
+
+<section id="contact" data-room="Exit">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>To the right: the agents</span></button>
+  <div class="card" data-to="To the right: the exit">
+    <h2>Wet plaster</h2>
+    <p>In French, whoever goes first, before things quite work, “wipes the plaster”. On weekdays I do that in healthcare: web applications, AI agents and MCP servers for developers, with an R&amp;D team of about ten people.<span class="only-3d"> It is all around you.</span></p>
+    <p class="actions"><a class="button" href="https://www.linkedin.com/in/younes-mahfoudi-967812218/" target="_blank" rel="noopener">Contact me on LinkedIn</a></p>
+    <p class="links"><a href="https://github.com/younes-mahfoudi" target="_blank" rel="noopener">See my GitHub</a><a href="#entrance">Visit again</a></p>
+    <p class="credits">Film tables based on spektrafilm by Andrea Volpato, CC BY-SA 4.0. Lettering: Federo and Ysabeau, SIL OFL. 3D: Three.js.</p>
+  </div>
+  <div class="card back kept" data-to="To the right: the agents" hidden>
+    <h3>The agent line</h3>
+    <p>Three agents pass the work along: analyze the bug, write the code, review it. An MCP server feeds them the right context through the cables.</p>
+    <p class="actions"><button class="button" type="button" data-act="6a">Send a bug</button><span class="status" data-status="6a" aria-live="polite">The line is running</span></p>
+  </div>
+  <div class="card back kept" data-to="To the right: the storeroom" hidden>
+    <h3>The storeroom</h3>
+    <p>The five casts in miniature: <span class="for-mouse">click</span><span class="for-touch">tap</span> one to go back to it. The little house is my home automation, with a Raspberry Pi and Home Assistant.</p>
+    <p class="actions"><button class="button" type="button" data-act="6b">Turn the lights off</button><span class="status" data-status="6b" aria-live="polite">The house lights are on</span></p>
+    <p class="links"><a href="#projection-studio">Projection Studio</a><a href="#film">CHDK</a><a href="#surf">Surf</a><a href="#reveal">Reveal</a><a href="#ocab">Ocab</a></p>
+  </div>
+  <div class="card back kept" data-to="To the right: the team" hidden>
+    <h3>The R&amp;D team</h3>
+    <p>About ten people. I enjoy helping a team grow as much as shipping code.</p>
+    <p class="actions"><button class="button" type="button" data-act="6c">Start a wave</button><span class="status" data-status="6c" aria-live="polite"></span></p>
+  </div></div>
+</section>
+</main>
+<audio id="voice" src="../audio/voice-en.mp3" preload="none"></audio>
+<script type="module" src="../js/main.js" onerror="document.body.classList.add('text-mode');document.querySelectorAll('.kept').forEach(function(f){f.hidden=false});document.getElementById('mode').hidden=true"></script>
+</body>
+</html>

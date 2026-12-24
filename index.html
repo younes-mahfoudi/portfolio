@@ -6,12 +6,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfolio de Younes Mahfoudi, développeur front-end et responsable d'équipe R&amp;D à Bordeaux.">
 <link rel="canonical" href="https://younes-mahfoudi.github.io/portfolio/">
+<link rel="alternate" hreflang="fr" href="https://younes-mahfoudi.github.io/portfolio/">
+<link rel="alternate" hreflang="en" href="https://younes-mahfoudi.github.io/portfolio/en/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://younes-mahfoudi.github.io/portfolio/">
 <meta property="og:title" content="Younes Mahfoudi, essuyer les plâtres">
 <meta property="og:description" content="Un portfolio à visiter comme un musée : cinq projets moulés en plâtre, que votre curseur éclaire.">
-<meta property="og:image" content="https://younes-mahfoudi.github.io/portfolio/partage.jpg">
+<meta property="og:image" content="https://younes-mahfoudi.github.io/portfolio/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Une enfilade de salles de musée colorées sous le nom Younes Mahfoudi en lettres de plâtre">
@@ -23,143 +26,144 @@
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 </head>
 <body>
-<a class="saut" href="#projection-studio">Aller aux projets</a>
+<a class="skip" href="#projection-studio">Aller aux projets</a>
 <canvas id="scene" aria-hidden="true"></canvas>
 
 <header>
-  <a class="nom" href="#entree">Younes Mahfoudi</a>
+  <a class="name" href="#entrance">Younes Mahfoudi</a>
   <nav id="plan" aria-label="Plan des salles"></nav>
-  <button id="texte" type="button" aria-pressed="false">Version texte</button>
+  <button id="mode" type="button" aria-pressed="false"><span class="long">Version texte</span><span class="short">Texte</span></button>
+  <a id="lang" href="en/" hreflang="en" lang="en"><span class="long">English</span><span class="short">EN</span></a>
 </header>
 
 <main>
-<section id="entree" data-salle="Entrée">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner</span></button>
-  <div class="fiche" data-vers="Revenir aux salles">
+<section id="entrance" data-room="Entrée">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner</span></button>
+  <div class="card" data-to="Revenir aux salles">
     <h1>Développeur front-end et responsable d'équipe R&amp;D, à Bordeaux</h1>
-    <p>Cinq projets, moulés en plâtre blanc<span class="visite">, que <span class="souris">votre curseur</span><span class="doigt">votre doigt</span> éclaire</span>.<span class="visite"> Faites défiler pour avancer, glissez pour regarder autour de vous.</span></p>
-    <p class="actions"><a class="bouton" href="#projection-studio">Entrer dans la première salle</a></p>
+    <p>Cinq projets, moulés en plâtre blanc<span class="only-3d">, que <span class="for-mouse">votre curseur</span><span class="for-touch">votre doigt</span> éclaire</span>.<span class="only-3d"> Faites défiler pour avancer, glissez pour regarder autour de vous.</span></p>
+    <p class="actions"><a class="button" href="#projection-studio">Entrer dans la première salle</a></p>
   </div>
-  <div class="fiche dos" data-vers="Se retourner" hidden>
+  <div class="card back" data-to="Se retourner" hidden>
     <h2>Le chantier</h2>
     <p>L'échelle et les sacs de plâtre sont encore là. Dans chaque salle, il y a aussi quelque chose dans votre dos : pensez à vous retourner.</p>
   </div></div>
 </section>
 
-<section id="projection-studio" data-salle="Projection Studio">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se tourner vers le faisceau</span></button>
-  <div class="fiche" data-vers="Revenir au tableau">
+<section id="projection-studio" data-room="Projection Studio">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se tourner vers le faisceau</span></button>
+  <div class="card" data-to="Revenir au tableau">
     <h2>Projection Studio</h2>
-    <p>Du mapping vidéo dans le navigateur. Une photo devient des formes, les formes s'animent, et un projecteur les repose exactement sur l'objet réel.<span class="visite"> C'est ce qui se passe sur ce tableau : le projecteur est derrière vous.</span></p>
+    <p>Du mapping vidéo dans le navigateur. Une photo devient des formes, les formes s'animent, et un projecteur les repose exactement sur l'objet réel.<span class="only-3d"> C'est ce qui se passe sur ce tableau : le projecteur est derrière vous.</span></p>
     <dl><dt>Technique</dt><dd>JavaScript, sans serveur ni compte</dd><dt>Collection</dt><dd>Code ouvert</dd></dl>
-    <p class="actions"><button class="bouton" type="button" data-act="1">Changer d'ambiance</button><span class="etat" data-etat="1" aria-live="polite">Éclosion</span></p>
-    <p class="liens"><a href="https://younes-mahfoudi.github.io/projection-studio/" target="_blank" rel="noopener">Ouvrir l'outil</a><a href="https://github.com/younes-mahfoudi/projection-studio" target="_blank" rel="noopener">Voir le code</a></p>
+    <p class="actions"><button class="button" type="button" data-act="1">Changer d'ambiance</button><span class="status" data-status="1" aria-live="polite">Éclosion</span></p>
+    <p class="links"><a href="https://younes-mahfoudi.github.io/projection-studio/" target="_blank" rel="noopener">Ouvrir l'outil</a><a href="https://github.com/younes-mahfoudi/projection-studio" target="_blank" rel="noopener">Voir le code</a></p>
   </div>
-  <div class="fiche dos" data-vers="Se tourner vers le faisceau" hidden>
+  <div class="card back" data-to="Se tourner vers le faisceau" hidden>
     <h3>Le faisceau</h3>
-    <p>Toute l'image voyage dans la lumière, du projecteur jusqu'aux pétales. <span class="souris">Bougez le curseur</span><span class="doigt">Touchez la salle</span> : la machine glisse, l'image reste sur la fleur.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="1a">Changer d'ambiance</button><span class="etat" data-etat="1a" aria-live="polite">Éclosion</span></p>
+    <p>Toute l'image voyage dans la lumière, du projecteur jusqu'aux pétales. <span class="for-mouse">Bougez le curseur</span><span class="for-touch">Touchez la salle</span> : la machine glisse, l'image reste sur la fleur.</p>
+    <p class="actions"><button class="button" type="button" data-act="1a">Changer d'ambiance</button><span class="status" data-status="1a" aria-live="polite">Éclosion</span></p>
   </div>
-  <div class="fiche dos" data-vers="Se tourner vers le projecteur" hidden>
+  <div class="card back" data-to="Se tourner vers le projecteur" hidden>
     <h3>Le projecteur</h3>
-    <p>C'est lui que <span class="souris">votre curseur</span><span class="doigt">votre doigt</span> déplace sur son rail. Dans l'objectif, l'image est déjà déformée pour tomber juste sur chaque pétale.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="1b">Changer d'ambiance</button><span class="etat" data-etat="1b" aria-live="polite">Éclosion</span></p>
+    <p>C'est lui que <span class="for-mouse">votre curseur</span><span class="for-touch">votre doigt</span> déplace sur son rail. Dans l'objectif, l'image est déjà déformée pour tomber juste sur chaque pétale.</p>
+    <p class="actions"><button class="button" type="button" data-act="1b">Changer d'ambiance</button><span class="status" data-status="1b" aria-live="polite">Éclosion</span></p>
   </div></div>
 </section>
 
-<section id="pellicule" data-salle="CHDK film simulation">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : le sujet</span></button>
-  <div class="fiche" data-vers="Revenir à l'appareil">
+<section id="film" data-room="CHDK film simulation">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : le sujet</span></button>
+  <div class="card" data-to="Revenir à l'appareil">
     <h2>CHDK film simulation</h2>
-    <p>Un module qui donne à un compact Canon de 2005 le rendu de huit pellicules, dans l'appareil, sans ordinateur.<span class="visite"> Ici, toute la salle passe dans ses tables de couleur, et la photo sèche derrière vous.</span></p>
+    <p>Un module qui donne à un compact Canon de 2005 le rendu de huit pellicules, dans l'appareil, sans ordinateur.<span class="only-3d"> Ici, toute la salle passe dans ses tables de couleur, et la photo sèche derrière vous.</span></p>
     <dl><dt>Technique</dt><dd>C en calcul entier, modèle de film en Python</dd><dt>Collection</dt><dd>Code ouvert, 164 modèles Canon pris en charge, un seul essayé en vrai</dd></dl>
-    <p class="actions"><button class="bouton" type="button" data-act="2">Changer de pellicule</button><span class="etat" data-etat="2" aria-live="polite">Sans pellicule</span></p>
-    <p class="liens"><a href="https://github.com/younes-mahfoudi/chdk-film-simulation" target="_blank" rel="noopener">Voir le code</a></p>
+    <p class="actions"><button class="button" type="button" data-act="2">Changer de pellicule</button><span class="status" data-status="2" aria-live="polite">Sans pellicule</span></p>
+    <p class="links"><a href="https://github.com/younes-mahfoudi/chdk-film-simulation" target="_blank" rel="noopener">Voir le code</a></p>
   </div>
-  <div class="fiche dos" data-vers="Se retourner : le sujet" hidden>
+  <div class="card back" data-to="Se retourner : le sujet" hidden>
     <h3>Le sujet</h3>
     <p>L'appareil d'en face le photographie pour de vrai. Chaque tirage est pris depuis son objectif, puis passé dans la table de couleur de la pellicule.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="2a">Photographier</button><span class="etat" data-etat="2a" aria-live="polite">Huit pellicules à essayer</span></p>
+    <p class="actions"><button class="button" type="button" data-act="2a">Photographier</button><span class="status" data-status="2a" aria-live="polite">Huit pellicules à essayer</span></p>
   </div></div>
 </section>
 
-<section id="surf" data-salle="Surf Lacanau">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : la vague</span></button>
-  <div class="fiche" data-vers="Revenir à la montre">
+<section id="surf" data-room="Surf Lacanau">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : la vague</span></button>
+  <div class="card" data-to="Revenir à la montre">
     <h2>Surf Lacanau</h2>
-    <p>Un cadran de montre Garmin qui affiche le surf report de Lacanau au poignet.<span class="visite"> Le relief suit la houle prévue, jour par jour. La vague est dans votre dos.</span></p>
+    <p>Un cadran de montre Garmin qui affiche le surf report de Lacanau au poignet.<span class="only-3d"> Le relief suit la houle prévue, jour par jour. La vague est dans votre dos.</span></p>
     <dl><dt>Technique</dt><dd>Monkey C, Cloudflare Worker</dd><dt>Collection</dt><dd>Code ouvert, 123 montres compatibles</dd></dl>
-    <p class="actions"><button class="bouton" type="button" data-act="3">Jour suivant</button><span class="etat" data-etat="3" aria-live="polite">Jeudi 24, 2 à 4,5 m</span></p>
-    <p class="liens"><a href="https://github.com/younes-mahfoudi/lacanau-surf" target="_blank" rel="noopener">Voir le code</a><span>Prévisions relevées le 24 décembre 2026</span></p>
+    <p class="actions"><button class="button" type="button" data-act="3">Jour suivant</button><span class="status" data-status="3" aria-live="polite">Jeudi 24, 2 à 4,5 m</span></p>
+    <p class="links"><a href="https://github.com/younes-mahfoudi/lacanau-surf" target="_blank" rel="noopener">Voir le code</a><span>Prévisions relevées le 24 décembre 2026</span></p>
   </div>
-  <div class="fiche dos" data-vers="Se retourner : la vague" hidden>
+  <div class="card back" data-to="Se retourner : la vague" hidden>
     <h3>La vague du jour</h3>
     <p>La houle prévue à Lacanau, à l'échelle du surfeur. Changez de jour : la montre et la vague bougent ensemble.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="3a">Jour suivant</button><span class="etat" data-etat="3a" aria-live="polite">Jeudi 24, 2 à 4,5 m</span></p>
+    <p class="actions"><button class="button" type="button" data-act="3a">Jour suivant</button><span class="status" data-status="3a" aria-live="polite">Jeudi 24, 2 à 4,5 m</span></p>
   </div></div>
 </section>
 
-<section id="reveal" data-salle="Reveal">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : le mur</span></button>
-  <div class="fiche" data-vers="Revenir au buste voilé">
+<section id="reveal" data-room="Reveal">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : le mur</span></button>
+  <div class="card" data-to="Revenir au buste voilé">
     <h2>Reveal</h2>
-    <p>Une app de rencontre où l'on écoute avant de voir. Tout commence par une voix, puis les photos se dévoilent au fil de la conversation.<span class="visite"> Ici, le visage reste voilé, sauf sur le mur d'en face.</span></p>
+    <p>Une app de rencontre où l'on écoute avant de voir. Tout commence par une voix, puis les photos se dévoilent au fil de la conversation.<span class="only-3d"> Ici, le visage reste voilé, sauf sur le mur d'en face.</span></p>
     <dl><dt>Technique</dt><dd>Application iPhone, bientôt sur l'App Store</dd><dt>Collection</dt><dd>Particulière : le code est privé</dd></dl>
-    <p class="actions"><button class="bouton" type="button" data-act="4">Écouter la voix</button><span class="etat" data-etat="4" aria-live="polite">Profil fictif, voix synthétique</span></p>
-    <p class="liens"><a href="https://beta.meetreveal.app/fr" target="_blank" rel="noopener">Voir le site de Reveal</a></p>
+    <p class="actions"><button class="button" type="button" data-act="4">Écouter la voix</button><span class="status" data-status="4" aria-live="polite">Profil fictif, voix synthétique</span></p>
+    <p class="links"><a href="https://beta.meetreveal.app/fr" target="_blank" rel="noopener">Voir le site de Reveal</a></p>
   </div>
-  <div class="fiche dos" data-vers="Se retourner : le mur" hidden>
+  <div class="card back" data-to="Se retourner : le mur" hidden>
     <h3>Un visage, si vous écoutez</h3>
     <p>Les tiges avancent tant que la voix parle, et rentrent dans le mur si vous la coupez. C'est l'idée de Reveal : on se découvre en se parlant.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="4a">Écouter la voix</button><span class="etat" data-etat="4a" aria-live="polite">Il attend votre écoute</span></p>
+    <p class="actions"><button class="button" type="button" data-act="4a">Écouter la voix</button><span class="status" data-status="4a" aria-live="polite">Il attend votre écoute</span></p>
   </div></div>
 </section>
 
-<section id="ocab" data-salle="Ocab">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : les départs</span></button>
-  <div class="fiche" data-vers="Revenir à la voiture">
+<section id="ocab" data-room="Ocab">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>Se retourner : les départs</span></button>
+  <div class="card" data-to="Revenir à la voiture">
     <h2>Ocab</h2>
     <p>La voiture vers l'aéroport, partagée entre voyageurs qui partent au même moment. Le prix baisse quand quelqu'un vous rejoint. Il n'augmente jamais.</p>
     <dl><dt>Technique</dt><dd>Application mobile et site web</dd><dt>Collection</dt><dd>Particulière : le code est privé</dd></dl>
-    <p class="actions"><button class="bouton" type="button" data-act="5">Ajouter un passager</button><span class="etat" data-etat="5" aria-live="polite">Seul, 60 €</span></p>
-    <p class="liens"><a href="https://www.ocab.pro/" target="_blank" rel="noopener">Voir le site d'Ocab</a><span>Prix d'exemple</span></p>
+    <p class="actions"><button class="button" type="button" data-act="5">Ajouter un passager</button><span class="status" data-status="5" aria-live="polite">Seul, 60 €</span></p>
+    <p class="links"><a href="https://www.ocab.pro/" target="_blank" rel="noopener">Voir le site d'Ocab</a><span>Prix d'exemple</span></p>
   </div>
-  <div class="fiche dos" data-vers="Se retourner : les départs" hidden>
+  <div class="card back" data-to="Se retourner : les départs" hidden>
     <h3>Les départs</h3>
     <p>Trois vols proches, une seule voiture. Chaque voyageur qui monte quitte le trottoir et fait baisser le prix des autres.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="5a">Ajouter un passager</button><span class="etat" data-etat="5a" aria-live="polite">Seul, 60 €</span></p>
-    <p class="liens"><span>Vols et prix d'exemple</span></p>
+    <p class="actions"><button class="button" type="button" data-act="5a">Ajouter un passager</button><span class="status" data-status="5a" aria-live="polite">Seul, 60 €</span></p>
+    <p class="links"><span>Vols et prix d'exemple</span></p>
   </div></div>
 </section>
 
-<section id="contact" data-salle="Sortie">
-  <div class="cartel"><button class="tour" type="button" data-tour><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>À droite : les agents</span></button>
-  <div class="fiche" data-vers="À droite : la sortie">
+<section id="contact" data-room="Sortie">
+  <div class="label"><button class="turn" type="button" data-turn><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11c0-3 3.6-5 8-5s8 2 8 5-3.600 5-8 5H8"/><path d="m11 12.500-3.500 3.500 3.500 3.500"/></svg><span>À droite : les agents</span></button>
+  <div class="card" data-to="À droite : la sortie">
     <h2>Essuyer les plâtres</h2>
-    <p>Passer en premier, quand rien n'est encore au point. En semaine, je le fais dans la santé : applications web, agents IA et serveurs MCP pour les développeurs, avec une équipe R&amp;D d'une dizaine de personnes.<span class="visite"> Tout est autour de vous.</span></p>
-    <p class="actions"><a class="bouton" href="https://www.linkedin.com/in/younes-mahfoudi-967812218/" target="_blank" rel="noopener">Me contacter sur LinkedIn</a></p>
-    <p class="liens"><a href="https://github.com/younes-mahfoudi" target="_blank" rel="noopener">Voir mon GitHub</a><a href="#entree">Refaire la visite</a></p>
+    <p>Passer en premier, quand rien n'est encore au point. En semaine, je le fais dans la santé : applications web, agents IA et serveurs MCP pour les développeurs, avec une équipe R&amp;D d'une dizaine de personnes.<span class="only-3d"> Tout est autour de vous.</span></p>
+    <p class="actions"><a class="button" href="https://www.linkedin.com/in/younes-mahfoudi-967812218/" target="_blank" rel="noopener">Me contacter sur LinkedIn</a></p>
+    <p class="links"><a href="https://github.com/younes-mahfoudi" target="_blank" rel="noopener">Voir mon GitHub</a><a href="#entrance">Refaire la visite</a></p>
     <p class="credits">Tables de pellicule d'après spektrafilm d'Andrea Volpato, CC BY-SA 4.0. Lettres : Federo et Ysabeau, SIL OFL. 3D : Three.js.</p>
   </div>
-  <div class="fiche dos garde" data-vers="À droite : les agents" hidden>
+  <div class="card back kept" data-to="À droite : les agents" hidden>
     <h3>La chaîne d'agents</h3>
     <p>Trois agents se passent le travail : analyser le bug, écrire le code, le relire. Un serveur MCP leur donne le bon contexte, par les câbles.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="6a">Envoyer un bug</button><span class="etat" data-etat="6a" aria-live="polite">La chaîne tourne</span></p>
+    <p class="actions"><button class="button" type="button" data-act="6a">Envoyer un bug</button><span class="status" data-status="6a" aria-live="polite">La chaîne tourne</span></p>
   </div>
-  <div class="fiche dos garde" data-vers="À droite : les réserves" hidden>
+  <div class="card back kept" data-to="À droite : les réserves" hidden>
     <h3>Les réserves</h3>
-    <p>Les cinq moulages en réduction : <span class="souris">cliquez sur</span><span class="doigt">touchez</span> l'un d'eux pour y retourner. La petite maison, c'est ma domotique, avec un Raspberry Pi et Home Assistant.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="6b">Éteindre la maison</button><span class="etat" data-etat="6b" aria-live="polite">La maison est allumée</span></p>
-    <p class="liens"><a href="#projection-studio">Projection Studio</a><a href="#pellicule">CHDK</a><a href="#surf">Surf</a><a href="#reveal">Reveal</a><a href="#ocab">Ocab</a></p>
+    <p>Les cinq moulages en réduction : <span class="for-mouse">cliquez sur</span><span class="for-touch">touchez</span> l'un d'eux pour y retourner. La petite maison, c'est ma domotique, avec un Raspberry Pi et Home Assistant.</p>
+    <p class="actions"><button class="button" type="button" data-act="6b">Éteindre la maison</button><span class="status" data-status="6b" aria-live="polite">La maison est allumée</span></p>
+    <p class="links"><a href="#projection-studio">Projection Studio</a><a href="#film">CHDK</a><a href="#surf">Surf</a><a href="#reveal">Reveal</a><a href="#ocab">Ocab</a></p>
   </div>
-  <div class="fiche dos garde" data-vers="À droite : l'équipe" hidden>
+  <div class="card back kept" data-to="À droite : l'équipe" hidden>
     <h3>L'équipe R&amp;D</h3>
     <p>Une dizaine de personnes. Faire grandir une équipe me plaît autant que livrer du code.</p>
-    <p class="actions"><button class="bouton" type="button" data-act="6c">Lancer une ola</button><span class="etat" data-etat="6c" aria-live="polite"></span></p>
+    <p class="actions"><button class="button" type="button" data-act="6c">Lancer une ola</button><span class="status" data-status="6c" aria-live="polite"></span></p>
   </div></div>
 </section>
 </main>
-<audio id="voix" src="audio/voix-synthetique.mp3" preload="none"></audio>
-<script type="module" src="js/main.js" onerror="document.body.classList.add('plat');document.querySelectorAll('.garde').forEach(function(f){f.hidden=false});document.getElementById('texte').hidden=true"></script>
+<audio id="voice" src="audio/voice-fr.mp3" preload="none"></audio>
+<script type="module" src="js/main.js" onerror="document.body.classList.add('text-mode');document.querySelectorAll('.kept').forEach(function(f){f.hidden=false});document.getElementById('mode').hidden=true"></script>
 </body>
 </html>

@@ -1,26 +1,55 @@
-# Essuyer les plâtres
+# Wet Plaster
 
-Le portfolio de Younes Mahfoudi, à visiter comme un musée : sept salles en 3D, cinq projets moulés en plâtre, et un curseur qui sert de vidéoprojecteur.
+The portfolio of Younes Mahfoudi, built as a museum you walk through: seven rooms in 3D, five projects cast in white plaster, and a cursor that works as a video projector.
 
-**[Visiter](https://younes-mahfoudi.github.io/portfolio/)**
+**[Visit in English](https://younes-mahfoudi.github.io/portfolio/en/)** · **[Visiter en français](https://younes-mahfoudi.github.io/portfolio/)**
 
-On fait défiler pour avancer et on glisse pour regarder autour de soi. Le bouton « Version texte » donne le même contenu sans 3D.
+The French title is *Essuyer les plâtres*, literally "to wipe the plaster": to go first, before things quite work.
 
-## Technique
+## How to visit
 
-- Three.js, sans étape de construction : le navigateur charge directement les fichiers de ce dépôt.
-- Tout est modélisé en code. Les tirages photo sont rendus depuis l'objectif de l'appareil exposé, puis passés dans les tables de couleur de [chdk-film-simulation](https://github.com/younes-mahfoudi/chdk-film-simulation).
-- Clavier, écran tactile et réglage « réduire les animations » pris en charge.
+- Scroll to walk, drag to look around. Every room has something behind you.
+- Move the cursor to move the projector, and click a work to make it react.
+- On a keyboard, the left and right arrows turn your head.
+- The "Text version" button gives the main content without 3D. It also takes over when WebGL is not available.
 
-Pour l'ouvrir en local :
+## How it works
+
+There is no build step: the browser loads the files of this repository as they are. The only library is Three.js, included in `vendor/`.
+
+| Path | What it holds |
+|---|---|
+| `index.html`, `en/index.html` | The page and its copy, in French and in English |
+| `css/style.css` | The layout, shared by both languages |
+| `js/main.js` | The visit: walking, turning your head, the projector, the final image |
+| `js/museum.js` | The architecture: rooms, vaults, floors and plaster |
+| `js/works.js` | The casts, and what the projector paints on them |
+| `js/surroundings.js` | What stands around the visitor in each room |
+| `js/strings.js` | The words drawn in 3D and on the buttons, in both languages |
+| `data/` | Film color tables, letter outlines, the veil, the face and the timing of the voices |
+
+A few details worth a look:
+
+- **Projection mapping.** Each work paints a 2D canvas, which a spotlight then casts as a texture. `P(x, y, z)` gives the pixel that lands on a given point of the cast, so the image fits the relief.
+- **Real prints.** In the film room, the photos are rendered through the lens of the camera on display, then graded with color tables derived from [chdk-film-simulation](https://github.com/younes-mahfoudi/chdk-film-simulation).
+- **Steady frame rate.** Static parts are merged by material, only nearby rooms are drawn, and the resolution drops before the frame rate does.
+- **Reduced motion.** With that system setting on, the set stands still and every button keeps its effect.
+
+## Run it locally
 
 ```
 python -m http.server
 ```
 
-## Crédits
+Then open http://localhost:8000/ for French, or http://localhost:8000/en/ for English.
 
-- Tables de pellicule (`data/films.js`) : d'après spektrafilm d'Andrea Volpato, CC BY-SA 4.0.
-- Lettres : Federo et Ysabeau Office, SIL Open Font License (`fonts/`).
-- Three.js : licence MIT (`vendor/`).
-- La voix de la salle Reveal est synthétique, et les visages sont imaginaires.
+## Edit the text
+
+Change the same sentence in `index.html` and `en/index.html`. Words that appear inside the 3D scene are in `js/strings.js`.
+
+## Credits
+
+- Film color tables (`data/films.js`): based on spektrafilm by Andrea Volpato, CC BY-SA 4.0.
+- Lettering: Federo and Ysabeau Office, SIL Open Font License (see `fonts/`).
+- Three.js: MIT License (see `vendor/`).
+- The voices in the Reveal room are synthetic, and the faces are imaginary.
